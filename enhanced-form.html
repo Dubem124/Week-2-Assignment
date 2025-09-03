@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enhanced Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      line-height: 1.6;
+    }
+    header, footer {
+      background: #f4f4f4;
+      padding: 10px;
+      text-align: center;
+    }
+    main {
+      max-width: 800px;
+      margin: auto;
+    }
+    form {
+      background: #fafafa;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+    }
+    fieldset {
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      padding: 10px;
+    }
+    legend {
+      font-weight: bold;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    input, select, textarea, button {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 20px;
+    }
+    table, th, td {
+      border: 1px solid #333;
+    }
+    th, td {
+      padding: 8px;
+      text-align: center;
+    }
+    ul {
+      margin-top: 10px;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 6px;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Enhanced HTML5 Form Example</h1>
+    <p>Demonstrating form features, lists, tables, and media</p>
+  </header>
+
+  <main>
+    <!-- Media Example -->
+    <section>
+      <h2>Introduction Media</h2>
+      
+      <!-- Image -->
+      <img src="sample.jpg" alt="Sample Image">
+
+      <!-- Video -->
+      <video width="100%" controls>
+        <source src="sample.mp4" type="video/mp4">
+        Your browser does not support the video playback.
+      </video>
+    </section>
+
+    <!-- List Example -->
+    <section>
+      <h2>Form Features Covered</h2>
+      <ul>
+        <li>Validation with <code>required</code> and <code>pattern</code></li>
+        <li>Autocomplete support</li>
+        <li>Readonly fields</li>
+        <li>Media, lists, and tables</li>
+      </ul>
+    </section>
+
+    <!-- Table Example -->
+    <section>
+      <h2>Available Courses</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Course</th>
+            <th>Duration</th>
+            <th>Fee</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Web Development</td>
+            <td>3 Months</td>
+            <td>$300</td>
+          </tr>
+          <tr>
+            <td>Data Science</td>
+            <td>6 Months</td>
+            <td>$600</td>
+          </tr>
+          <tr>
+            <td>Graphic Design</td>
+            <td>2 Months</td>
+            <td>$200</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Form Example -->
+    <section>
+      <h2>Registration Form</h2>
+      <form action="#" method="post" autocomplete="on">
+        
+        <fieldset>
+          <legend>Personal Information</legend>
+          <label for="fullname">Full Name:</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+          
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="example@mail.com" required autocomplete="email">
+          
+          <label for="phone">Phone Number:</label>
+          <input type="tel" id="phone" name="phone" placeholder="+1234567890" pattern="^\+?\d{10,15}$" required>
+          
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob" required>
+          
+          <label for="country">Country:</label>
+          <select id="country" name="country" required>
+            <option value="">--Select--</option>
+            <option value="nigeria">Nigeria</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+          </select>
+        </fieldset>
+        
+        <fieldset>
+          <legend>Account Details</legend>
+          <label for="username">Username:</label>
+          <input type="text" id="username" name="username" required autocomplete="username">
+          
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" placeholder="Min 6 characters" minlength="6" required autocomplete="new-password">
+          
+          <label for="readonly-id">User ID (Readonly):</label>
+          <input type="text" id="readonly-id" name="userid" value="USR-12345" readonly>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferences</legend>
+          <label>
+            <input type="checkbox" name="subscribe" checked>
+            Subscribe to newsletter
+          </label>
+          
+          <label>Gender:</label>
+          <label><input type="radio" name="gender" value="male" required> Male</label>
+          <label><input type="radio" name="gender" value="female"> Female</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Additional Information</legend>
+          <label for="comments">Comments:</label>
+          <textarea id="comments" name="comments" rows="4" placeholder="Your message here..."></textarea>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Enhanced Form Demo</p>
+  </footer>
+</body>
+</html>
